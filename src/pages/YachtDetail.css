@@ -1,0 +1,302 @@
+.yacht-detail-page {
+  padding-top: 80px;
+  min-height: 100vh;
+}
+
+.yacht-detail-top {
+  background: var(--beige);
+  padding: 4rem 0;
+}
+
+.yacht-detail-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.yacht-info-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--navy);
+}
+
+.yacht-subtitle {
+  color: var(--gold);
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.yacht-header-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.yacht-description-section {
+  padding: 4rem 0;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.yacht-tagline {
+  font-size: 2rem;
+  color: var(--navy);
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.yacht-description {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: var(--dark-gray);
+}
+
+.yacht-key-specs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 3rem 0;
+  border-top: 2px solid var(--beige);
+  border-bottom: 2px solid var(--beige);
+}
+
+.key-spec-item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: var(--beige);
+  border-radius: 8px;
+}
+
+.key-spec-icon {
+  font-size: 2.5rem;
+}
+
+.key-spec-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.key-spec-content strong {
+  color: var(--gold);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.key-spec-content span {
+  color: var(--navy);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.yacht-rates-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  padding: 4rem 0;
+}
+
+.rates-table,
+.fuel-costs-table {
+  background: var(--beige);
+  padding: 2.5rem;
+  border-radius: 8px;
+}
+
+.rates-table h3,
+.fuel-costs-table h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--navy);
+}
+
+.rates-table table,
+.fuel-costs-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rates-table th,
+.fuel-costs-table th {
+  text-align: left;
+  padding: 1rem;
+  border-bottom: 2px solid var(--navy);
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.rates-table td,
+.fuel-costs-table td {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(26, 42, 74, 0.1);
+  color: var(--dark-gray);
+}
+
+.rates-table tr:last-child td,
+.fuel-costs-table tr:last-child td {
+  border-bottom: none;
+}
+
+.yacht-specs {
+  margin: 4rem 0;
+}
+
+.yacht-amenities-section {
+  padding: 4rem 0;
+  border-top: 2px solid var(--beige);
+}
+
+.yacht-amenities-section h3 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  color: var(--navy);
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.amenity-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem;
+  background: var(--beige);
+  border-radius: 4px;
+  color: var(--navy);
+  font-weight: 500;
+}
+
+.amenity-icon {
+  color: var(--gold);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.yacht-included-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  padding: 4rem 0;
+  border-top: 2px solid var(--beige);
+}
+
+.included-column h3,
+.available-column h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--navy);
+}
+
+.included-column ul,
+.available-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.included-column li,
+.available-column li {
+  padding: 0.8rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  color: var(--dark-gray);
+  line-height: 1.8;
+}
+
+.included-column li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-weight: bold;
+}
+
+.available-column li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--navy);
+  font-weight: bold;
+}
+
+.yacht-policies-section {
+  padding: 4rem 0;
+  border-top: 2px solid var(--beige);
+}
+
+.yacht-policies-section h3 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  color: var(--navy);
+}
+
+.policies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.policy-item {
+  background: var(--beige);
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.policy-item h4 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+  color: var(--navy);
+}
+
+.policy-item p {
+  color: var(--dark-gray);
+  line-height: 1.8;
+}
+
+.yacht-cta-section {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  padding: 4rem 0;
+  border-top: 2px solid var(--beige);
+}
+
+.yacht-detail-error {
+  padding: 4rem 0;
+  text-align: center;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 968px) {
+  .yacht-detail-header {
+    grid-template-columns: 1fr;
+  }
+
+  .yacht-key-specs {
+    grid-template-columns: 1fr;
+  }
+
+  .yacht-rates-section {
+    grid-template-columns: 1fr;
+  }
+
+  .yacht-included-section {
+    grid-template-columns: 1fr;
+  }
+
+  .yacht-cta-section {
+    flex-direction: column;
+  }
+}
+

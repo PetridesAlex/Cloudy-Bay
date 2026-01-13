@@ -1,0 +1,6 @@
+.scroll-fade-in,
+.scroll-fade-in-left,
+.scroll-fade-in-right {
+  will-change: opacity, transform;
+}
+

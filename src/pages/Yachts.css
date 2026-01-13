@@ -1,0 +1,43 @@
+.yachts-page {
+  min-height: 100vh;
+  padding-top: 80px;
+}
+
+.yachts-hero {
+  background: var(--gradient-primary);
+  color: var(--white);
+  padding: 80px 0;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.yachts-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: var(--white);
+}
+
+.yachts-hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.yachts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 3rem;
+  padding-bottom: 4rem;
+}
+
+@media (max-width: 768px) {
+  .yachts-hero h1 {
+    font-size: 2rem;
+  }
+
+  .yachts-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
